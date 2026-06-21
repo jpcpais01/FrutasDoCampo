@@ -1,26 +1,52 @@
 @import "tailwindcss";
 
+@theme {
+  --font-serif: var(--font-playfair), Georgia, serif;
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  
+  --color-brand-green-50: #f2f8f4;
+  --color-brand-green-100: #e1efe6;
+  --color-brand-green-200: #c5dfce;
+  --color-brand-green-300: #9cc6aa;
+  --color-brand-green-400: #6ea781;
+  --color-brand-green-500: #47895d;
+  --color-brand-green-600: #346c46;
+  --color-brand-green-700: #295538;
+  --color-brand-green-800: #1b3d27;
+  --color-brand-green-900: #0f2417;
+  --color-brand-green-950: #06100a;
+
+  --color-brand-terracotta-50: #fdf8f6;
+  --color-brand-terracotta-100: #fbf0ea;
+  --color-brand-terracotta-200: #f5dbce;
+  --color-brand-terracotta-300: #ebbcab;
+  --color-brand-terracotta-400: #df9780;
+  --color-brand-terracotta-500: #cc6c4c;
+  --color-brand-terracotta-600: #be5332;
+  --color-brand-terracotta-700: #9d3f23;
+  --color-brand-terracotta-800: #81321d;
+  --color-brand-terracotta-900: #4d1c10;
+
+  --color-brand-ochre-50: #fefcf3;
+  --color-brand-ochre-100: #fdf7df;
+  --color-brand-ochre-200: #faebb6;
+  --color-brand-ochre-300: #f5da82;
+  --color-brand-ochre-400: #eec34b;
+  --color-brand-ochre-500: #e2ab28;
+  --color-brand-ochre-600: #c38b1d;
+  --color-brand-ochre-700: #a26c19;
+  --color-brand-ochre-800: #825318;
+  --color-brand-ochre-900: #4f300f;
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --background: #fafaf9; /* stone-50 */
+  --foreground: #1c1917; /* stone-900 */
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
 }
+
